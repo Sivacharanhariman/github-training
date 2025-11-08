@@ -1,0 +1,29 @@
+---
+import '../styles/admin.css';
+---
+
+
+<html lang="en">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <title>Dinerstack Admin</title>
+    </head>
+        <body>
+            <header>
+                <h1>Admin Panel</h1>
+                <nav>
+                    <slot name="nav" />
+                </nav>
+            </header>
+            <aside>
+                <slot name="sidebar" />
+            </aside>
+            <main>
+                <slot />
+                <footer>
+                    <slot name="footer" />
+                </footer>
+            </main>
+        </body>
+</html>

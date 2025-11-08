@@ -28,6 +28,7 @@ const RAW_RUNTIME_STATE =
       [null, {\
         "packageLocation": "./",\
         "packageDependencies": [\
+          ["@picocss/pico", "npm:2.1.1"],\
           ["astro", "npm:5.15.4"],\
           ["dinerstack", "workspace:."]\
         ],\
@@ -709,6 +710,15 @@ const RAW_RUNTIME_STATE =
         "packageLocation": "../../../../snap/code/211/.local/share/yarn/berry/cache/@oslojs-encoding-npm-1.1.0-6905042d8f-10c0.zip/node_modules/@oslojs/encoding/",\
         "packageDependencies": [\
           ["@oslojs/encoding", "npm:1.1.0"]\
+        ],\
+        "linkType": "HARD"\
+      }]\
+    ]],\
+    ["@picocss/pico", [\
+      ["npm:2.1.1", {\
+        "packageLocation": "../../../../snap/code/211/.local/share/yarn/berry/cache/@picocss-pico-npm-2.1.1-adea4c2424-10c0.zip/node_modules/@picocss/pico/",\
+        "packageDependencies": [\
+          ["@picocss/pico", "npm:2.1.1"]\
         ],\
         "linkType": "HARD"\
       }]\
@@ -1736,6 +1746,7 @@ const RAW_RUNTIME_STATE =
       ["workspace:.", {\
         "packageLocation": "./",\
         "packageDependencies": [\
+          ["@picocss/pico", "npm:2.1.1"],\
           ["astro", "npm:5.15.4"],\
           ["dinerstack", "workspace:."]\
         ],\
