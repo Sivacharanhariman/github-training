@@ -1,5 +1,45 @@
+
+
 /* Import Pico CSS Fluid Classless */
 @import "@picocss/pico/css/pico.fluid.classless.min.css";
+
+
+
+:root {
+	--shadow-elevation-low:
+		0.3px 0.5px 0.6px hsl(var(--shadow-color) / 0.45),
+		0.4px 0.8px 0.9px -1.6px hsl(var(--shadow-color) / 0.38),
+		1px 2px 2.2px -3.3px hsl(var(--shadow-color) / 0.31);
+	--shadow-elevation-medium:
+		0.3px 0.5px 0.6px hsl(var(--shadow-color) / 0.48),
+		0.7px 1.4px 1.6px -1.1px hsl(var(--shadow-color) / 0.42),
+		1.9px 3.9px 4.4px -2.2px hsl(var(--shadow-color) / 0.36),
+		5px 10px 11.2px -3.3px hsl(var(--shadow-color) / 0.3);
+	--shadow-elevation-high:
+		0.3px 0.5px 0.6px hsl(var(--shadow-color) / 0.44),
+		1.1px 2.2px 2.5px -0.5px hsl(var(--shadow-color) / 0.42),
+		2.1px 4.2px 4.7px -0.9px hsl(var(--shadow-color) / 0.39),
+		3.7px 7.5px 8.4px -1.4px hsl(var(--shadow-color) / 0.36),
+		6.4px 12.8px 14.4px -1.9px hsl(var(--shadow-color) / 0.34),
+		10.6px 21.1px 23.7px -2.4px hsl(var(--shadow-color) / 0.31),
+		16.6px 33.2px 37.3px -2.8px hsl(var(--shadow-color) / 0.28),
+		25px 50px 56.2px -3.3px hsl(var(--shadow-color) / 0.25);
+}
+
+:root:not([data-theme="light"]) {
+	--section-border: 1px solid #4c4c4c;
+	--shadow-color: 0deg 0% 0%;
+
+
+
+}
+
+:root:not([data-theme="dark"]) {
+	--section-border: none;
+	--shadow-color: 0deg 0% 58%;
+
+	--pico-background-color: #f3f2f2;
+}
 
 /* Admin layout grid applied to body and semantic elements */
 body {
@@ -16,21 +56,20 @@ body {
 header {
 	grid-area: header;
 	padding: 1rem;
-	background: var(--pico-background, #f8f9fa);
-	border-bottom: 1px solid #e0e0e0;
+	box-shadow: var(--shadow-elevation-medium);
+	border-bottom: var(--section-border)
 }
 
 aside {
 	grid-area: aside;
 	padding: 1rem;
-	background: var(--pico-muted-background, #f3f3f3);
-	border-right: 1px solid #e0e0e0;
+	box-shadow: var(--shadow-elevation-medium);
+	border-right: var(--section-border)
 }
 
 main {
 	grid-area: main;
 	padding: 2rem 1.5rem 1.5rem 1.5rem;
-	background: var(--pico-background, #fff);
 	display: flex;
 	flex-direction: column;
 	min-height: 0;
@@ -39,6 +78,7 @@ main {
 footer {
 	margin-top: auto;
 	padding: 1rem 0 0 0;
-	border-top: 1px solid #e0e0e0;
+	border-top: var(--section-border);
 	background: transparent;
+
 }

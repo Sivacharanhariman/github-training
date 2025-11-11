@@ -1,29 +1,40 @@
 ---
-import '../styles/admin.css';
+import "../styles/admin.css";
 ---
 
-
-<html lang="en">
+<html lang="en" data-theme="dark">
     <head>
         <meta charset="UTF-8" />
         <meta name="viewport" content="width=device-width, initial-scale=1.0" />
         <title>Dinerstack Admin</title>
     </head>
-        <body>
-            <header>
-                <h1>Admin Panel</h1>
-                <nav>
-                    <slot name="nav" />
-                </nav>
-            </header>
-            <aside>
-                <slot name="sidebar" />
-            </aside>
-            <main>
-                <slot />
-                <footer>
-                    <slot name="footer" />
-                </footer>
-            </main>
-        </body>
+    <body>
+        <header>
+            <nav>
+                <slot name="nav" />
+            </nav>
+        </header>
+        <aside>
+            <slot name="sidebar" />
+        </aside>
+        <main>
+            <slot />
+            <footer>
+                <slot name="footer" />
+            </footer>
+        </main>
+        <script>
+            const toggle = document.getElementById("theme-toggle");
+            const html = document.documentElement;
+            // Set initial state based on attribute
+            (toggle as HTMLInputElement).checked =
+                html.getAttribute("data-theme") === "dark";
+            toggle.addEventListener("change", () => {
+                html.setAttribute(
+                    "data-theme",
+                    (toggle as HTMLInputElement).checked ? "dark" : "light",
+                );
+            });
+        </script>
+    </body>
 </html>
